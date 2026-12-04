@@ -47,14 +47,14 @@
                     {{ token.name }}
                   </div>
                   <div
-                    class="text-xs text-muted-foreground flex items-center gap-2 flex-wrap"
+                    class="text-xs text-muted-foreground flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:gap-2"
                   >
                     <span>
                       {{ $t("created") }}: {{ formatDate(token.created_at) }}
                     </span>
                     <span
                       v-if="token.last_used_at"
-                      class="text-muted-foreground"
+                      class="hidden text-muted-foreground sm:inline"
                     >
                       •
                     </span>
@@ -223,14 +223,14 @@
                     {{ token.name }}
                   </div>
                   <div
-                    class="text-xs text-muted-foreground flex items-center gap-2 flex-wrap"
+                    class="text-xs text-muted-foreground flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:gap-2"
                   >
                     <span>
                       {{ $t("created") }}: {{ formatDate(token.created_at) }}
                     </span>
                     <span
                       v-if="token.last_used_at"
-                      class="text-muted-foreground"
+                      class="hidden text-muted-foreground sm:inline"
                     >
                       •
                     </span>
